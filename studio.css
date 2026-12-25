@@ -1,0 +1,39 @@
+:root{--night:#0c0e16;--slate:#171a27;--edge:#32364b;--white:#f6f6ff;--iris:#b2acff;--soft:#b5bbcf;--sans:"Segoe UI",Arial,sans-serif}
+::selection{color:#101320;background:#b2acff}
+:focus-visible{outline:3px solid #afa7ff;outline-offset:3px}
+html[data-studio] body{background:var(--night)!important;color:var(--white);font-family:var(--sans)!important;--cyan:var(--iris);--bg:var(--night);--panel:var(--slate);--line:var(--edge);--muted:var(--soft)}
+#studio-home{display:inline-flex;align-items:center;gap:9px;position:fixed;bottom:14px;left:14px;z-index:99999;background:#171a27;color:#d7d4ff;border:1px solid #555878;border-radius:12px;padding:10px 14px;font:600 13px/1.4 var(--sans);text-decoration:none;box-shadow:0 5px 24px #0004}
+#studio-home:hover{background:#b2acff;color:#101320}
+html[data-studio] :is(h1,h2,h3,h4,h5,h6,.elementor-heading-title,.menu-item a,.elementor-button,button){font-family:var(--sans)!important}
+html[data-studio] :is(h1,h2,h3){letter-spacing:-.035em}
+html[data-studio] :is(.header-area,.header-menu-area,.main-header-bar,.ast-primary-header-bar,.ast-mobile-header-wrap,.navigation,.site-footer,.footer-area,.header-top,.site-below-footer-wrap,.site-primary-footer-wrap){background:var(--slate)!important;color:white!important}
+html[data-studio] :is(.main-menu,.ast-builder-menu,.ast-mobile-header-wrap,.header-area) a:not(.theme-btn){color:var(--white)!important}
+html[data-studio] :is(.main-menu,.ast-builder-menu,.header-area) a:hover{color:var(--iris)!important}
+html[data-studio] :is(.elementor-button,.theme-btn,.main-btn,.btn-primary,.ast-button,.common-btn,.contact-btn,.wp-block-button__link){background:var(--iris)!important;color:var(--night)!important;border:0!important;border-radius:12px!important;text-shadow:none!important}
+html[data-studio] .elementor-button *{color:inherit!important}
+html[data-studio] :is(.elementor-background-overlay,.slider-overlay){background-color:#101329!important}
+html[data-studio] :is(.elementor-kit-447,.elementor-kit-290,.elementor){--e-global-color-primary:#b2acff!important;--e-global-color-accent:#b2acff!important;--e-global-color-text:#c6cbe1!important}
+html[data-studio] :is(.site-content,.site,.site-main,.about-area,.service-area,.project-area,.blog-area,.team-area,.contact-area,.services-area,.feature-area){background-color:var(--night)!important;color:var(--white)}
+html[data-studio] :is(.elementor-heading-title,.elementor-widget-text-editor,.elementor-widget-text-editor p,.elementor-icon-box-title,.elementor-icon-box-description,.section-title h2,.section-title p,.slider-title,.slider-content h1){color:var(--white)!important}
+html[data-studio] :is(.section-title .short-title,.sub-title,.play,.back,.value,.eyebrow,.brand-mark){color:var(--iris)!important}
+html[data-studio] :is(.card,.weather-panel,.app-shell .panel,.app-shell .console,.app-shell .commands,.app-shell .workspace>section){border:1px solid var(--edge)!important;background:var(--slate)!important;color:var(--white);border-radius:18px!important;box-shadow:none!important}
+html[data-studio] :is(.wrap .hero h1,.container>header h1,.app-shell h1){background:none!important;color:var(--white)!important;-webkit-text-fill-color:currentColor}
+html[data-studio="Weather"] *{font-family:var(--sans)}
+html[data-studio="Weather"] :is(button,#search),html[data-studio="LaptopProcess"] button:not(:disabled){background:var(--iris);color:var(--night);border-radius:12px;box-shadow:none}
+html[data-studio="Weather"] #search{background:white}
+html[data-studio="Weather"] main:before{content:"Weather";font:700 clamp(40px,7vw,74px) var(--sans);letter-spacing:-.05em}
+html[data-studio="Weather"] .weather-panel{flex-wrap:wrap}
+html[data-studio="GAME"] .back{display:none}
+html[data-studio="GAME"] .card:hover{border-color:var(--iris)!important}
+@media(max-width:680px){#studio-home{padding:7px 10px;font-size:12px;bottom:6px;left:6px}html[data-studio] body{padding-bottom:48px}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+
+html[data-studio] :is(.ast-custom-button,.te-cta-btn,.te-theme-btn,.send-button){color:var(--night)!important;background:var(--iris)!important;border-color:var(--iris)!important;border-radius:10px!important}
+html[data-studio] :is(.te-slider-title span,.te-slider-short-title,.te-section-title .short-title,.hero-content-wrap span){color:var(--iris)!important}
+html[data-studio] .app-shell .workspace{background:var(--slate);border-color:var(--edge)}
+html[data-studio] .app-shell .message{background:#24283b}
+html[data-studio] .hero-area{background-color:var(--night)!important}
+html[data-studio] .elementor-section:not([style]) .elementor-widget-text-editor{background:#0c0e16dd;border-radius:10px;padding:10px}
+html[data-studio] :is(.ast-header-button-1,.ast-header-button-2) a .ast-custom-button{color:#101320!important;background:#b2acff!important}
+html[data-studio="GAMING"] .te-main-menu ul li a{font-size:13px!important;letter-spacing:0!important}
+html[data-studio="LaptopProcess"] .card h3{color:var(--iris)}
